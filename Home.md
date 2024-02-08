@@ -1,7 +1,7 @@
 Welcome to the FT_IRC wiki!
 ---
 
-| | | 🐙 |
+| | 🎧 | 🐙 |
 |---|---|---|
 |[inchoi](https://github.com/InryeolChoi) | [hyungjup](https://github.com/wamma) | [hyungjpa](https://github.com/PHJoon)|
 
